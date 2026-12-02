@@ -907,5 +907,39 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Landing Page Prompt Is Too Short, and 20 Customer Quotes Fix It",
+    "slug": "prompt-ai-landing-page-copy-converts",
+    "meta_description": "Prompting AI for landing page copy that converts starts with raw customer language, not a topic. Here's the exact process I use on paid traffic.",
+    "date": "December 02, 2026",
+    "date_iso": "2026-12-02",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/8534377/pexels-photo-8534377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nngroup.com",
+      "wordstream.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "OpenAI Finally Released GPT-2, and Marketers Should Stay Calm",
+    "slug": "gpt-2-full-release-marketers-2019",
+    "meta_description": "OpenAI released the full 1.5B GPT-2 in November 2019. Here's what it means for ad copy testing, what it can't do, and how to use it without wasting budget.",
+    "date": "October 17, 2019",
+    "date_iso": "2019-10-17",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/29828529/pexels-photo-29828529.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "openai.com"
+    ],
+    "posted_iso": "2026-12-02",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
