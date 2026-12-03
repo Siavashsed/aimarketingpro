@@ -941,5 +941,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Cost Per Lead Isn't a Media Problem. It's a Routing Problem",
+    "slug": "ai-workflow-cut-cost-per-lead",
+    "meta_description": "Build an AI workflow that cuts your cost per lead by fixing lead filtering, response speed, and ad signals. Real numbers from $10M+ in managed spend.",
+    "date": "December 03, 2026",
+    "date_iso": "2026-12-03",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hbr.org",
+      "mckinsey.com"
+    ],
+    "posted_iso": "2026-12-03",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
