@@ -958,5 +958,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Age and Zip Code Cost Me $38,000 Before Behavior Segments Won",
+    "slug": "ai-audience-segmentation-beyond-demographics",
+    "meta_description": "AI audience segmentation works when you cluster on behavior, not age and zip code. Here's what moved a $38K account from 1.4 to 2.9 ROAS.",
+    "date": "December 04, 2026",
+    "date_iso": "2026-12-04",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/7567235/pexels-photo-7567235.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "hbr.org"
+    ],
+    "posted_iso": "2026-12-04",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
