@@ -975,5 +975,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Product Descriptions Fail Because You Skip the Customer Reviews",
+    "slug": "ai-product-descriptions-rank-convert",
+    "meta_description": "AI product descriptions rank and convert when you feed them real customer language and specs. Here's the workflow I use after $10M+ in ad spend.",
+    "date": "December 05, 2026",
+    "date_iso": "2026-12-05",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/5237660/pexels-photo-5237660.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "blog.google",
+      "developers.google.com",
+      "spiegel.medill.northwestern.edu"
+    ],
+    "posted_iso": "2026-12-05",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
