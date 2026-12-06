@@ -993,5 +993,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Programmatic SEO With AI Still Works, Until You Publish Page 5,000",
+    "slug": "programmatic-seo-ai-penalties-staying-safe",
+    "meta_description": "Programmatic SEO with AI works when each page has real data and a real answer. Here's what Google penalizes and how to roll out safely.",
+    "date": "December 06, 2026",
+    "date_iso": "2026-12-06",
+    "author": "Alex Merritt",
+    "image": "https://images.pexels.com/photos/4604639/pexels-photo-4604639.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.google.com",
+      "ahrefs.com"
+    ],
+    "posted_iso": "2026-12-06",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
