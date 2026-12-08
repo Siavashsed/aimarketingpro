@@ -1027,5 +1027,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Weekly Ad Report Should Write Itself by Monday 7 AM",
+    "slug": "ai-agent-weekly-performance-reports",
+    "meta_description": "Build an AI agent for weekly performance marketing reports: pull data by API, let the model draft, and keep a human on the final verdict.",
+    "date": "December 08, 2026",
+    "date_iso": "2026-12-08",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/36633892/pexels-photo-36633892.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "gartner.com",
+      "developers.google.com",
+      "developers.facebook.com",
+      "modelcontextprotocol.io"
+    ],
+    "posted_iso": "2026-12-08",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
