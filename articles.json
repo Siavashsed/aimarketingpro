@@ -1047,5 +1047,43 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Email Personalization at Scale Fails at the Data Layer, Not the Prompt",
+    "slug": "personalizing-email-campaigns-ai-workflow",
+    "meta_description": "A working AI workflow for personalizing email campaigns at scale: segment first, generate in blocks, QA hard, and measure on clicks instead of opens.",
+    "date": "December 09, 2026",
+    "date_iso": "2026-12-09",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/8121630/pexels-photo-8121630.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "apple.com",
+      "epsilon.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "GPT-3 Just Landed, and Marketers Are Already Overpromising What It Can Do",
+    "slug": "gpt-3-marketing-copy-2020-reaction",
+    "meta_description": "GPT-3 reached marketers in 2020. Here's what the beta actually did in ad copy tests, what Microsoft's license changes, and where the hype breaks.",
+    "date": "June 07, 2020",
+    "date_iso": "2020-06-07",
+    "author": "Rohan Mehta",
+    "image": "https://images.pexels.com/photos/5717731/pexels-photo-5717731.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "openai.com",
+      "arxiv.org",
+      "blogs.microsoft.com",
+      "theguardian.com"
+    ],
+    "posted_iso": "2026-12-09",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
