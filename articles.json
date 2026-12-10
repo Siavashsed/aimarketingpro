@@ -1085,5 +1085,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "The Real Cost of AI Marketing Hides in Labor, Not Subscriptions",
+    "slug": "real-cost-of-ai-marketing-roi",
+    "meta_description": "The real cost of AI marketing isn't the tool fee. A performance marketer breaks down tokens, review hours and ROI per channel with real numbers.",
+    "date": "December 10, 2026",
+    "date_iso": "2026-12-10",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/15096572/pexels-photo-15096572.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "mckinsey.com",
+      "anthropic.com",
+      "fortune.com"
+    ],
+    "posted_iso": "2026-12-10",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
