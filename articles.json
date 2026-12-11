@@ -1103,5 +1103,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Programmatic SEO Works Until Your Pages Stop Earning Their Place",
+    "slug": "ai-programmatic-seo-where-penalized",
+    "meta_description": "AI programmatic SEO works on data-rich templates and fails on thin pages at scale. Here's where Google rewards it and where it penalizes you.",
+    "date": "December 11, 2026",
+    "date_iso": "2026-12-11",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "developers.google.com",
+      "ahrefs.com"
+    ],
+    "posted_iso": "2026-12-11",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
