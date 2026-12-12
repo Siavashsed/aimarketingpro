@@ -1120,5 +1120,22 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your AI Content Passes Spellcheck and Still Lies About Your Brand",
+    "slug": "audit-ai-content-voice-facts",
+    "meta_description": "Audit AI generated marketing content in two separate passes, one for facts and one for brand voice, before a wrong claim costs you real money.",
+    "date": "December 12, 2026",
+    "date_iso": "2026-12-12",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/7654450/pexels-photo-7654450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hai.stanford.edu",
+      "bbc.com"
+    ],
+    "posted_iso": "2026-12-12",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
