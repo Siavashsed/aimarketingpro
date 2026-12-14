@@ -1137,5 +1137,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Copywriting Tools Lose More A/B Tests Than Vendors Admit",
+    "slug": "ai-copywriting-tools-real-ab-tests",
+    "meta_description": "AI copywriting tools can win A/B tests, but rarely on the first draft. Real test results and a workflow that actually moves conversion rates.",
+    "date": "December 14, 2026",
+    "date_iso": "2026-12-14",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/7688330/pexels-photo-7688330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "experimentguide.com",
+      "hbs.edu",
+      "nngroup.com"
+    ],
+    "posted_iso": "2026-12-14",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
