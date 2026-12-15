@@ -1155,5 +1155,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Claude Out-Wrote My Client's $8,000 Agency Retainer in One Afternoon",
+    "slug": "claude-ad-copy-vs-agency-retainer",
+    "meta_description": "Using Claude to write better ad copy than your agency comes down to the brief, not the model. Here's the exact input that beat a 3-week agency draft.",
+    "date": "December 15, 2026",
+    "date_iso": "2026-12-15",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/5912282/pexels-photo-5912282.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "nielsen.com",
+      "nber.org",
+      "siavashsed.github.io"
+    ],
+    "posted_iso": "2026-12-15",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
