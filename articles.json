@@ -1173,5 +1173,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Email Sequences Tied Human Ones on Opens. Clicks Told Another Story",
+    "slug": "ai-human-email-sequences-open-rates",
+    "meta_description": "AI-written email sequences match human ones on open rate. Here's what my tests show about clicks, revenue and why opens mislead.",
+    "date": "December 17, 2026",
+    "date_iso": "2026-12-17",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/6476367/pexels-photo-6476367.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "support.apple.com",
+      "litmus.com",
+      "mailchimp.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "GPT-3 Writes Passable Ad Copy. It Can't Pick Winners.",
+    "slug": "gpt-3-ad-copy-2020-retrospective",
+    "meta_description": "OpenAI's GPT-3 beta landed in 2020. Here's what it did for ad copy testing, where it failed, and why the bottleneck moved to measurement.",
+    "date": "January 09, 2020",
+    "date_iso": "2020-01-09",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/6763912/pexels-photo-6763912.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "openai.com",
+      "arxiv.org",
+      "theguardian.com"
+    ],
+    "posted_iso": "2026-12-17",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
