@@ -1210,5 +1210,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Lead Score Is Guessing. Train It on Closed Deals Instead",
+    "slug": "ai-lead-scoring-closed-won-data",
+    "meta_description": "An AI lead scoring system only works when it learns from closed-won deals. Here's how to build one, earn sales trust, and feed scores back to your ad platforms.",
+    "date": "December 21, 2026",
+    "date_iso": "2026-12-21",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/31738798/pexels-photo-31738798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "hbr.org",
+      "salesforce.com",
+      "support.google.com",
+      "developers.facebook.com"
+    ],
+    "posted_iso": "2026-12-21",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
