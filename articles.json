@@ -1229,5 +1229,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Claude Beats ChatGPT and Gemini at Copy, Until You Need Volume",
+    "slug": "claude-vs-chatgpt-gemini-ad-copy",
+    "meta_description": "ChatGPT vs Claude vs Gemini for marketing copy: Claude drafts best, ChatGPT spins variants fastest, Gemini earns its seat on research.",
+    "date": "December 22, 2026",
+    "date_iso": "2026-12-22",
+    "author": "Alex Merritt",
+    "image": "https://images.pexels.com/photos/37771535/pexels-photo-37771535.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "support.google.com",
+      "science.org",
+      "hbs.edu"
+    ],
+    "posted_iso": "2026-12-22",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
