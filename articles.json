@@ -1247,5 +1247,44 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Rivals' Ads Are Public. Stop Reading Them by Hand",
+    "slug": "ai-competitor-analysis-at-scale-system",
+    "meta_description": "AI competitor analysis works at scale when you track changes, tag every ad and verify claims. Here's the setup I'd run.",
+    "date": "December 24, 2026",
+    "date_iso": "2026-12-24",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/36781553/pexels-photo-36781553.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "facebook.com",
+      "adstransparency.google.com",
+      "eur-lex.europa.eu",
+      "cjr.org",
+      "hbs.edu"
+    ],
+    "posted_iso": "2026-12-24",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Facebook Wants Your Ad Budget on Autopilot. Let It, Carefully",
+    "slug": "facebook-campaign-budget-optimization-2019",
+    "meta_description": "Facebook's 2019 Campaign Budget Optimization mandate moves AI-powered marketing into your budget. Here's what to test before February 2020.",
+    "date": "March 16, 2019",
+    "date_iso": "2019-03-16",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/41519/business-computer-cute-female-41519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "facebook.com",
+      "investor.fb.com",
+      "iab.com"
+    ],
+    "posted_iso": "2026-12-25",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
