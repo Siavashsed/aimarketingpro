@@ -1304,5 +1304,23 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Stop Asking AI for Copy. Feed It Your Buyers' Complaints.",
+    "slug": "ai-landing-page-prompt-buyer-evidence",
+    "meta_description": "How to prompt AI for landing page copy that converts: give it buyer quotes, one offer, hard limits and a kill list before it writes a word.",
+    "date": "December 27, 2026",
+    "date_iso": "2026-12-27",
+    "author": "Priya Nair",
+    "image": "https://images.pexels.com/photos/8036324/pexels-photo-8036324.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "unbounce.com",
+      "nngroup.com",
+      "ftc.gov"
+    ],
+    "posted_iso": "2026-12-27",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
