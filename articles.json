@@ -1322,5 +1322,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your AI Attribution Model Is Paying the Wrong Channel",
+    "slug": "ai-attribution-models-wrong-channel-credit",
+    "meta_description": "AI marketing attribution models over-credit channels that catch buyers late. Here's how to test what your ads actually cause.",
+    "date": "December 28, 2026",
+    "date_iso": "2026-12-28",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/17483873/pexels-photo-17483873.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "support.google.com",
+      "pubsonline.informs.org",
+      "onlinelibrary.wiley.com",
+      "developers.google.com",
+      "github.com"
+    ],
+    "posted_iso": "2026-12-28",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
