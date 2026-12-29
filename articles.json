@@ -1342,5 +1342,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your 6x ROAS Might Be 1.3x. Incrementality Testing Tells You",
+    "slug": "incrementality-testing-ai-prove-new-revenue",
+    "meta_description": "Incrementality testing with AI shows which ad dollars create new revenue. How to run holdouts and geo tests, read the results and cut waste.",
+    "date": "December 29, 2026",
+    "date_iso": "2026-12-29",
+    "author": "Siavash Sadighi",
+    "image": "https://images.pexels.com/photos/7947963/pexels-photo-7947963.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubsonline.informs.org",
+      "nber.org",
+      "github.com",
+      "google.github.io",
+      "doi.org"
+    ],
+    "posted_iso": "2026-12-29",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
