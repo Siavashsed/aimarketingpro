@@ -1362,5 +1362,24 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Answers Cite Proof, and Your Brand Page Has Adjectives",
+    "slug": "get-brand-cited-ai-search",
+    "meta_description": "Get your brand cited in AI search with crawlable pages, hard numbers, third-party mentions and a weekly prompt test. Here's the playbook.",
+    "date": "December 30, 2026",
+    "date_iso": "2026-12-30",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/36444169/pexels-photo-36444169.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pewresearch.org",
+      "platform.openai.com",
+      "developers.google.com",
+      "arxiv.org"
+    ],
+    "posted_iso": "2026-12-30",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
