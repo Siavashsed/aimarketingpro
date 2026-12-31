@@ -1381,5 +1381,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "AI Answers Cite the Brands Other People Already Talk About",
+    "slug": "get-brand-cited-ai-answers",
+    "meta_description": "Generative engine optimization gets your brand cited in AI answers through open crawling, quotable facts and third-party mentions.",
+    "date": "December 31, 2026",
+    "date_iso": "2026-12-31",
+    "author": "Alex Merritt",
+    "image": "",
+    "outbound_links": [
+      "pewresearch.org",
+      "arxiv.org",
+      "ahrefs.com",
+      "platform.openai.com",
+      "developers.google.com"
+    ],
+    "posted_iso": "2026-12-31",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
