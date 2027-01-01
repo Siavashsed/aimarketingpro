@@ -1401,5 +1401,42 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Best Ad Angle Is Buried in a 3-Star Review",
+    "slug": "ai-mine-customer-reviews-ad-angles",
+    "meta_description": "Use AI to mine customer reviews for ad angles that convert: what to export, what to ask, and how to test the winners without faking proof.",
+    "date": "January 01, 2027",
+    "date_iso": "2027-01-01",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/7114/laptop-mobile.jpg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "spiegel.medill.northwestern.edu",
+      "ftc.gov"
+    ],
+    "posted_iso": "2027-01-01",
+    "available_languages": [
+      "en"
+    ]
+  },
+  {
+    "title": "Google Wants to Write Your Ads Now. Check Its Work.",
+    "slug": "google-marketing-live-2023-ai-ads",
+    "meta_description": "Google Marketing Live 2023 put generative AI inside Google Ads. What launched, how buyers reacted, and what to lock down before you switch it on.",
+    "date": "August 19, 2023",
+    "date_iso": "2023-08-19",
+    "author": "Rohan Mehta",
+    "image": "https://images.pexels.com/photos/39219842/pexels-photo-39219842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "reuters.com",
+      "about.fb.com",
+      "blog.google",
+      "mckinsey.com"
+    ],
+    "posted_iso": "2027-01-01",
+    "historical": true,
+    "available_languages": [
+      "en"
+    ]
   }
 ]
