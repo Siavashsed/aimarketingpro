@@ -1438,5 +1438,25 @@
     "available_languages": [
       "en"
     ]
+  },
+  {
+    "title": "Your Ads Report 4x ROAS. A Holdout May Say 1.6",
+    "slug": "incrementality-testing-ai-prove-ad-sales",
+    "meta_description": "Incrementality testing with AI shows which sales your ads caused. Run a geo holdout, read the lift, and cut spend that only takes credit.",
+    "date": "January 02, 2027",
+    "date_iso": "2027-01-02",
+    "author": "Jordan Cole",
+    "image": "https://images.pexels.com/photos/14547032/pexels-photo-14547032.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "outbound_links": [
+      "pubsonline.informs.org",
+      "onlinelibrary.wiley.com",
+      "github.com",
+      "google.github.io",
+      "academic.oup.com"
+    ],
+    "posted_iso": "2027-01-02",
+    "available_languages": [
+      "en"
+    ]
   }
 ]
